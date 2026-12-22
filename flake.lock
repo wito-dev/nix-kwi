@@ -3,11 +3,11 @@
     "kwi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797733635,
-        "narHash": "sha256-Uy9yV+E3s2I3Stme7XZV7OJRCYF4jaq54qLWWLUSBsw=",
+        "lastModified": 1797910537,
+        "narHash": "sha256-eUj/oaxhwD2opC1B95/s+H5qRJMZwoaEDDoXeUxI8U0=",
         "ref": "refs/heads/master",
-        "rev": "4717daebceaaff6c075f271d729b5238dee8b7b8",
-        "revCount": 305,
+        "rev": "ec9524d18ac5e87ad22b3e6bbf439d60d9a7f6d2",
+        "revCount": 308,
         "type": "git",
         "url": "https://invent.kde.org/utilities/kwi.git"
       },
